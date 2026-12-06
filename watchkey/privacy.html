@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>プライバシーポリシー - WatchKey</title>
+  <style>
+    body { font-family: sans-serif; max-width: 640px; margin: 40px auto; padding: 0 20px; color: #333; }
+    h1 { font-size: 1.4em; }
+    h2 { font-size: 1.1em; margin-top: 2em; }
+    p, li { line-height: 1.7; }
+    hr { margin: 2em 0; border: none; border-top: 1px solid #ddd; }
+  </style>
+</head>
+<body>
+  <h1>プライバシーポリシー / Privacy Policy</h1>
+  <p>WatchKey（以下「本アプリ」）のプライバシーポリシーです。本アプリは、Wear OS のウォッチをセキュリティキー（FIDO2 / パスキー）として使うためのアプリです。</p>
+
+  <h2>収集する情報</h2>
+  <p>本アプリは、個人情報およびユーザーデータを開発者や第三者のために収集しません。本アプリはインターネットに接続する権限を持たず、分析や広告の仕組みも含みません。</p>
+
+  <h2>ウォッチの中に保存する情報</h2>
+  <p>セキュリティキーとして動くために、次の情報をウォッチの中だけに保存します。</p>
+  <ul>
+    <li>登録したサイトの識別子（例：example.com）、そのサイトで使うユーザー名と表示名、資格情報の ID</li>
+    <li>署名用の秘密鍵（Android Keystore の中で作られ、ウォッチの外に取り出せません）</li>
+    <li>本アプリの PIN を確かめるための値（PIN そのものは保存しません）</li>
+    <li>認証や登録の履歴（サイトの識別子、操作の種類、日時）</li>
+    <li>本アプリの設定</li>
+  </ul>
+  <p>これらはバックアップの対象外で、ほかの端末に移りません。本アプリのリセット、またはアンインストールで消えます。</p>
+
+  <h2>NFC での通信</h2>
+  <p>ウォッチをスマートフォンやパソコンの NFC リーダーにかざし、ウォッチの画面で承認したときだけ、FIDO の規格で決められた応答（公開鍵、署名、資格情報の ID、登録時に受け取ったユーザー名など）を、かざした機器に送ります。送った先でのデータの扱いは、その機器のブラウザやサイトの方針に従います。</p>
+
+  <h2>外部への送信</h2>
+  <p>上の NFC での応答のほかに、本アプリがデータを外部のサーバーや第三者に送ることはありません。通知はウォッチの中だけに出し、スマートフォンには転送しません。</p>
+
+  <h2>お問い合わせ</h2>
+  <p>ご不明な点は GitHub (github.com/komtanz) までご連絡ください。</p>
+
+  <hr>
+
+  <h1>Privacy Policy (English)</h1>
+  <p>This policy applies to the WatchKey app, which turns a Wear OS watch into a security key (FIDO2 / passkeys).</p>
+
+  <h2>Data Collection</h2>
+  <p>This app does not collect any personal information or user data for the developer or third parties. It has no internet permission and contains no analytics or advertising.</p>
+
+  <h2>Data Stored on the Watch</h2>
+  <p>To work as a security key, the app stores the following only on the watch:</p>
+  <ul>
+    <li>Identifiers of the sites you register with (e.g. example.com), the user name and display name for each site, and credential IDs</li>
+    <li>Private signing keys (created inside the Android Keystore; they cannot be exported from the watch)</li>
+    <li>A value used to verify the app PIN (the PIN itself is not stored)</li>
+    <li>A history of sign-ins and registrations (site identifier, type of operation, time)</li>
+    <li>App settings</li>
+  </ul>
+  <p>This data is excluded from backups and is not transferred to other devices. Resetting or uninstalling the app deletes it.</p>
+
+  <h2>NFC Communication</h2>
+  <p>Only when you hold the watch to an NFC reader on a phone or computer and approve on the watch, the app sends the response defined by the FIDO standard (public key, signature, credential ID, and the user name received at registration) to that device. How that data is handled afterwards is governed by the browser or site on that device.</p>
+
+  <h2>External Transmission</h2>
+  <p>Apart from the NFC responses above, this app does not transmit any data to external servers or third parties. Notifications are shown only on the watch and are not forwarded to the phone.</p>
+
+  <h2>Contact</h2>
+  <p>For inquiries, please visit GitHub: github.com/komtanz</p>
+
+  <p>Last updated: 2026-12-07</p>
+</body>
+</html>
